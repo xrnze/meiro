@@ -237,7 +237,7 @@ func (a *app) signInDialog(c *ui.Context) {
 			if s.importFailed != "" {
 				m3.EmphasizedText(c, m3.TitleSmall, "Importing from "+s.importFailed+" did not work. Paste the Cookie header instead.").TextColor(sc.Primary)
 			}
-			m3.Text(c, m3.BodyMedium, "To paste it: open music.youtube.com while signed in, open your browser's developer tools (F12) and go to the Network tab, reload, pick a request to music.youtube.com, and copy the value of its Cookie request header.").TextColor(sc.OnSurfaceVariant)
+			m3.Text(c, m3.BodyMedium, "To paste it: sign in at music.youtube.com. Open Developer Tools (F12), select Network, and reload. Pick a request to that site and copy the full Cookie value under Request Headers. If Meiro cannot find your account, try the same steps on www.youtube.com.").TextColor(sc.OnSurfaceVariant)
 			box := ui.Column(c.Key("cookie-box")).Padding(12, 16).Radius(m3.Large).Background(sc.SurfaceContainerHighest)
 			if box.FocusWithin() {
 				box.Border(2, sc.Primary)

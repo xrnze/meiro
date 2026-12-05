@@ -1494,8 +1494,8 @@ func TestFailedBrowserImportOffersPastingTheCookieHeader(t *testing.T) {
 		t.Fatal(err)
 	}
 	tt.Frame()
-	if !tt.HasText("To paste it:") {
-		t.Fatalf("the dialog does not say where to copy the header from: %q", tt.Texts())
+	if !tt.HasText("copy the full Cookie value") || !tt.HasText("try the same steps on www.youtube.com") {
+		t.Fatalf("the dialog does not explain what to copy and where to try next: %q", tt.Texts())
 	}
 	if tt.HasText("Importing from Fakefox did not work. Paste the Cookie header instead.") {
 		t.Fatal("the fallback is announced before any import failed")
