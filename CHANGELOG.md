@@ -17,6 +17,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Changed
 
+- **Clearer Cookie sign-in instructions.** Copy the full Cookie header value. If Meiro cannot find your account with a cookie from YouTube Music, the dialog suggests trying one from YouTube instead.
 - **The player bar's empty space opens the full player.** The track's name and cover are no longer one giant button over the left of the bar; only its artist and album links act as buttons. Pressing the bar's empty areas, the padding and the spaces between its sections, opens the now-playing view, as the chevron next to the volume still does, and the chevron works as before.
 
 ### Fixed
